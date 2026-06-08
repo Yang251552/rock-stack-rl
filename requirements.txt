@@ -1,0 +1,6 @@
+# Dependencies for the no-GPU pieces: procedural rock generation + the analysis figure.
+# The simulation (Isaac Lab 2.3.2) is installed separately on a GPU box — see README "Reproduce".
+numpy>=1.24
+scipy>=1.10
+trimesh>=4.0
+matplotlib>=3.7
