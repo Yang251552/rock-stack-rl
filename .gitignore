@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs / runs
+*.log
+nohup.out
+
+# Heavy artifacts
+checkpoints/
+runs/
+wandb/
+*.pth
+*.ckpt
+*.pkl
+data/raw/
+data/processed/
+
+# Local config / secrets
+.aws/
+.envrc
+secrets.env
+*.pem
+*.tfstate*
